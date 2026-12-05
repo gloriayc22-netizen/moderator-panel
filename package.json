@@ -1,0 +1,2 @@
+{"name":"moderator-steal-an-animal","version":"1.0.0","private":true,"engines":{"node":">=18"},"scripts":{"start":"node server.js"},
+"dependencies":{"better-sqlite3":"^11.0.0","better-sqlite3-session-store":"^0.1.0","discord.js":"^14.16.0","dotenv":"^16.4.5","express":"^4.19.2","express-session":"^1.18.0"}}
